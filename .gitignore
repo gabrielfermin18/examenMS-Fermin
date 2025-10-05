@@ -1,0 +1,31 @@
+
+```gitignore
+# Archivos de compilación
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Configuración del IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
